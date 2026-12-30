@@ -1,8 +1,10 @@
 (() => {
 const E = Echo, $ = id => document.getElementById(id), KEY = 'echojump1', PER = [6, 5, 5, 4];
-let save = { done: {}, sound: true, music: true };
+let save = { done: {}, sound: true, music: true, shop: {}, hinted: [] }; // shop and hinted: iPhone app only
 try { Object.assign(save, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
-const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} if (window.Native) Native.save(JSON.stringify(save)); };
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify(save)); } catch (e) {} return window.Native ? Native.save(JSON.stringify(save)) : Promise.resolve(); };
+const ads = window.Ads, shop = window.Shop; // iPhone app only, see ads.js and shop.js
+const onward = f => ads ? ads.next(f) : f(); // leaving a finished level
 const worldOf = i => { let w = 0; while (i >= PER[w]) i -= PER[w++]; return w; };
 const count = b => (b & 1) + (b >> 1 & 1) + (b >> 2 & 1), passed = i => (save.done[i] || 0) & 1;
 const frontier = () => { let n = 0; for (let i = 0; i < LEVELS.length; i++) if (passed(i)) n = i + 1; return n; };
@@ -13,7 +15,7 @@ Sound.set({ on: save.sound, music: save.music });
 let G = null, screen = 'home', held = { l: 0, r: 0, j: 0 }, last = 0, acc = 0, time = 0, paused = false, toastT;
 const buzz = n => { if (window.Native) return Native.buzz(n); try { navigator.vibrate && navigator.vibrate(n); } catch (e) {} };
 
-function go(name) { screen = name; for (const s of ['home', 'levels', 'game']) $(s).hidden = s !== name; $('app').dataset.screen = name; if (name === 'levels') drawLevels(); if (name !== 'game') document.body.style.background = ''; closeSheet(); if (name === 'home') $('play').textContent = frontier() ? 'Continue' : 'Play'; }
+function go(name) { screen = name; if (ads) ads.home(name === 'home'); for (const s of ['home', 'levels', 'game']) $(s).hidden = s !== name; $('app').dataset.screen = name; if (name === 'levels') drawLevels(); if (name !== 'game') document.body.style.background = ''; closeSheet(); if (name === 'home') $('play').textContent = frontier() ? 'Continue' : 'Play'; }
 function drawLevels() {
   let i = 0, stars = 0; const box = $('worlds'); box.textContent = ''; const f = Math.min(frontier(), LEVELS.length - 1);
   Art.WORLDS.forEach((P, w) => { const s = document.createElement('section'); s.className = 'world'; s.style.cssText = 'position:static;background:' + P.rock; const h = document.createElement('h3'), g = document.createElement('div'); h.textContent = P.name; s.append(h, g);
@@ -60,7 +62,7 @@ function died() {
 }
 function win() {
   Sound.bell(392); setTimeout(() => Sound.bell(523, .16), 260); buzz([30, 40, 60]); for (let k = 0; k < 4; k++) setTimeout(() => G && burst(G.L.exit[0] + .5, G.L.exit[1] + .4, '#fff', 0, true), k * 160);
-  const got = 1 | (G.echoes.length <= G.L.def.par ? 2 : 0) | (G.s.shard ? 4 : 0); save.done[G.i] = (save.done[G.i] || 0) | got; keep(); const mine = G; setTimeout(() => { if (G === mine && screen === 'game') winSheet(got); }, 900);
+  const got = 1 | (G.echoes.length <= G.L.def.par ? 2 : 0) | (G.s.shard ? 4 : 0); save.done[G.i] = (save.done[G.i] || 0) | got; keep(); if (ads) ads.roundOver(); const mine = G; setTimeout(() => { if (G === mine && screen === 'game') winSheet(got); }, 900);
 }
 function burst(x, y, col, n, ring) { if (ring) G.parts.push({ x, y, r: .3, col, ring: 1, vx: 0, vy: 0, life: 1 }); for (let i = 0; i < n; i++) { const a = Math.random() * 6.3, v = 1 + Math.random() * 3; G.parts.push({ x, y, r: .05 + Math.random() * .09, col, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 2, life: 1 }); } }
 
@@ -105,13 +107,16 @@ const par = n => n === 0 ? 'Finish without an echo' : `Finish with ${n} echo${n 
 function winSheet(got) {
   const lastOne = G.i === LEVELS.length - 1, all = got === 7;
   sheet(lastOne ? 'The canyon rings!' : all ? 'Perfect ring!' : 'Level complete', [[got & 1, 'Ring the bell'], [got & 2, par(G.L.def.par)], [got & 4, 'Bring the star home']], lastOne ? 'You finished every level. The stars you missed are waiting in the level list.' : '',
-    [lastOne ? ['Choose a level', () => go('levels'), 'go'] : ['Next level', () => load(G.i + 1), 'go'], ['Play again', () => load(G.i), 'half'], ['Levels', () => go('levels'), 'half']]);
+    [lastOne ? ['Choose a level', () => onward(() => go('levels')), 'go'] : ['Next level', () => onward(() => load(G.i + 1)), 'go'], ['Play again', () => onward(() => load(G.i)), 'half'], ['Levels', () => onward(() => go('levels')), 'half']]);
 }
+const showMe = () => G.echoes.length ? 'Show me the next run' : 'Show me the first run';
+const needsHint = () => shop && !save.hinted.includes(G.i); // in the app, a hint opens one level's solution for good
 function pause() {
   if (!G || screen !== 'game' || G.s.won) return; const v = save.done[G.i] || 0;
   sheet(G.L.def.name, [[v & 1, 'Ring the bell'], [v & 2, par(G.L.def.par)], [v & 4, 'Bring the star home']], '', [['Keep playing', closeSheet, 'go'],
-    [G.echoes.length ? 'Show me the next run' : 'Show me the first run', hint], ['Clear echoes', () => { G.echoes = []; closeSheet(); G.ghost = null; run(); }, 'half'], ['Levels', () => go('levels'), 'half'],
+    ...(needsHint() ? [] : [[showMe(), hint]]), ['Clear echoes', () => { G.echoes = []; closeSheet(); G.ghost = null; run(); }, 'half'], ['Levels', () => go('levels'), 'half'],
     [save.sound ? 'Sound on' : 'Sound off', e => { save.sound = !save.sound; Sound.set({ on: save.sound }); keep(); e.target.textContent = save.sound ? 'Sound on' : 'Sound off'; }, 'half'], [save.music ? 'Music on' : 'Music off', e => { save.music = !save.music; Sound.set({ music: save.music }); keep(); e.target.textContent = save.music ? 'Music on' : 'Music off'; }, 'half']]);
+  if (needsHint()) { const box = document.createElement('div'), n = G.i; box.id = 'shHelp'; $('shBtns').firstChild.after(box); shop.offer(box, showMe(), () => { save.hinted.push(n); keep(); hint(); }); }
 }
 
 /* ---------- controls ---------- */
@@ -151,6 +156,7 @@ function loop(now) {
   if (screen === 'game' && G && G.bg) { if (!paused) { acc += dt; while (acc >= 1 / 60) { acc -= 1 / 60; tick(); } } G.time = time; cx.setTransform(dpr, 0, 0, dpr, 0, 0); Art.frame(cx, G, u); }
   requestAnimationFrame(loop);
 }
+if (shop) { shop.start({ state: save.shop, keep }); ads.hush = q => Sound.set({ on: save.sound && !q, music: save.music && !q }); }
 go('home'); requestAnimationFrame(loop);
 window.EJ = { get G() { return G; }, load, held, tick, saveEcho, go, freeze(v) { paused = v; } }; // used by tools/test.js
 })();

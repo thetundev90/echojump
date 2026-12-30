@@ -8,5 +8,5 @@
     buzz(n) { const strong = Array.isArray(n) || n >= 50; Haptics.impact({ style: strong ? 'HEAVY' : 'LIGHT' }).catch(() => {}); }
   };
   try { const { value } = await Prefs.get({ key: KEY }); if (value) localStorage.setItem(KEY, value); } catch (e) {}
-  const s = document.createElement('script'); s.src = 'game.js'; document.body.append(s);
+  const s = document.createElement('script'); s.src = 'game.js'; s.onload = () => Ads.start(); document.body.append(s);
 })();
