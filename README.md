@@ -6,14 +6,13 @@ A puzzle platform game for phones. Every attempt you save replays beside you as 
 `.github/workflows/iphone.yml` plays all 20 levels, builds the iPhone app on a GitHub Mac and, for changes on `main`, sends it to TestFlight. It never releases anything on the public App Store. Until the Apple secrets exist, it builds without sending.
 
 ## One-time setup for TestFlight
-1. [Register an App ID](https://developer.apple.com/account/resources/identifiers/list) with the bundle ID `com.samirovsky.echojump`.
-2. [Add a new iOS app](https://appstoreconnect.apple.com/apps) in App Store Connect with that bundle ID.
-3. In this repository, open Settings, then Environments, then `prod` (or Secrets and variables, then Actions), and add:
+1. In this repository, open Settings, then Environments, then `prod` (or Secrets and variables, then Actions), and add:
    - secret `ASC_KEY_P8`: the full text of an App Store Connect team key file with Admin access
    - secret `ASC_KEY_ID`: the key ID
    - secret `ASC_ISSUER_ID`: the issuer ID
    - variable `APPLE_TEAM_ID` (optional): the team ID
-4. In Actions, open iPhone app and press Run workflow.
+2. In Actions, open iPhone app and press Run workflow. The first run registers the bundle ID `com.samirovsky.echojump` with Apple.
+3. [Add a new iOS app](https://appstoreconnect.apple.com/apps) in App Store Connect with that bundle ID, then run the workflow again.
 
 Never commit the key file. `.gitignore` blocks `*.p8`, but check before you push.
 
