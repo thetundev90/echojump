@@ -4,8 +4,10 @@ The **App Store page** workflow on GitHub reads this file and `app-store.json`, 
 
 - **Name (30 max):** Echo Jump Game
 - **Subtitle (30 max):** Your last try helps the next
+- **Second category:** Entertainment
 - **Category:** Games, with Puzzle and Action
 - **Keywords (100 bytes max):** platformer,puzzle,time,clone,replay,bell,canyon,levels,brain,logic,offline,run,ghost,plan,think
+- **Promotional text (170 max):** Save a run and it plays again beside you. Hold a door with your last try, stand on the one before, and reach the bell together. Can you do it with fewer echoes?
 - **Price:** free, in every country except mainland China and Vietnam, which want a local licence for games
 - **Copyright:** the year and the owner's name, in `app-store.json`
 - **Links:** in `app-store.json`
