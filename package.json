@@ -1,0 +1,20 @@
+{
+  "name": "echo-jump",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node tools/test.js",
+    "test:app": "PAGE=www/index.html node tools/test.js && node tools/test-app.js",
+    "build": "node tools/build-app.js",
+    "sync": "node tools/build-app.js && cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.7.2",
+    "@capacitor/haptics": "8.0.3",
+    "@capacitor/ios": "^8.7.2",
+    "@capacitor/preferences": "^8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.2"
+  }
+}

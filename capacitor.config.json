@@ -1,0 +1,1 @@
+{ "appId": "com.samirovsky.echojump", "appName": "Echo Jump", "webDir": "www", "backgroundColor": "#b02f5b", "ios": { "contentInset": "never", "scrollEnabled": false } }
