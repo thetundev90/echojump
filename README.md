@@ -21,6 +21,6 @@ Never commit the key file. `.gitignore` blocks `*.p8`, but check before you push
 - `tools/levels-src.js`: the level maps. `make-levels.js N` checks level N, `make-levels.js join` writes `site/levels.js`, `shortcuts.js N` looks for solutions with fewer echoes.
 - `tools/test.js`, `tools/test-app.js`: play the game in a browser (need Playwright).
 - `tools/rename.js "New Name"`: changes the app's name everywhere.
-- `tools/make-icon.js`: draws the icon and launch screen.
+- `tools/make-icon.js`: draws the launch screen. The icon is a finished picture in `ios/App/App/Assets.xcassets/AppIcon.appiconset`.
 
 Fonts are Bagel Fat One and Nunito Sans; their licences are in `site/fonts`.
