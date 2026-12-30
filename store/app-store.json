@@ -1,0 +1,41 @@
+{
+  "privacyUrl": "https://thetundev90.github.io/echo-jump/privacy/",
+  "supportUrl": "https://thetundev90.github.io/support/",
+  "marketingUrl": "https://thetundev90.github.io/echo-jump/",
+  "copyright": "",
+  "subcategories": [
+    "GAMES_PUZZLE",
+    "GAMES_ACTION"
+  ],
+  "skipCountries": [
+    "CHN",
+    "VNM"
+  ],
+  "ageRatingConfirmed": true,
+  "ageRating": {
+    "advertising": true,
+    "gambling": false,
+    "lootBox": false,
+    "unrestrictedWebAccess": false,
+    "userGeneratedContent": false,
+    "messagingAndChat": false,
+    "socialMedia": false,
+    "healthOrWellnessTopics": false,
+    "parentalControls": false,
+    "ageAssurance": false,
+    "violenceCartoonOrFantasy": "INFREQUENT",
+    "violenceRealistic": "NONE",
+    "violenceRealisticProlongedGraphicOrSadistic": "NONE",
+    "gunsOrOtherWeapons": "NONE",
+    "horrorOrFearThemes": "NONE",
+    "matureOrSuggestiveThemes": "NONE",
+    "sexualContentOrNudity": "NONE",
+    "sexualContentGraphicAndNudity": "NONE",
+    "profanityOrCrudeHumor": "NONE",
+    "alcoholTobaccoOrDrugUseOrReferences": "NONE",
+    "medicalOrTreatmentInformation": "NONE",
+    "gamblingSimulated": "NONE",
+    "contests": "NONE"
+  },
+  "purchases": []
+}
