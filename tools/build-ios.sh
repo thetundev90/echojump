@@ -20,7 +20,7 @@ mkdir -p build
 # Signed ad hoc here; the real App Store signature is added at export.
 if ! xcodebuild archive -project ios/App/App.xcodeproj -scheme App -configuration Release \
   -destination generic/platform=iOS -archivePath "$work/app.xcarchive" \
-  CURRENT_PROJECT_VERSION="$(date -u +%Y%m%d%H%M)" CODE_SIGN_STYLE=Automatic \
+  MARKETING_VERSION="$(node -p 'require("./package.json").version')" CURRENT_PROJECT_VERSION="$(date -u +%Y%m%d%H%M)" CODE_SIGN_STYLE=Automatic \
   CODE_SIGN_IDENTITY=- AD_HOC_CODE_SIGNING_ALLOWED=YES DEVELOPMENT_TEAM="$team" > build/xcodebuild.log 2>&1; then
   grep -E 'error:' build/xcodebuild.log | sort -u | head -20 || true
   tail -40 build/xcodebuild.log; exit 1
