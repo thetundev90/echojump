@@ -6,7 +6,7 @@
     "fullScreen": "ca-app-pub-3940256099942544/4411468910",
     "rewarded": "ca-app-pub-3940256099942544/1712485313"
   },
-  "real": { "app": "", "banner": "", "fullScreen": "", "rewarded": "" },
+  "real": { "app": "ca-app-pub-5159074935268135~5650185293", "banner": "ca-app-pub-5159074935268135/1374375859", "fullScreen": "ca-app-pub-5159074935268135/9061294182", "rewarded": "ca-app-pub-5159074935268135/5614526274" },
   "support": "games@mail.codeinterview.dev",
   "privacy": "https://thetundev90.github.io/echo-jump/privacy/"
 }
