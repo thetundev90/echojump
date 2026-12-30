@@ -35,19 +35,29 @@ jobs:
     needs: play
     runs-on: macos-26
     timeout-minutes: 40
+    # The Apple secrets can be saved in the "prod" environment or for the whole repository.
+    environment: ${{ github.ref == 'refs/heads/main' && 'prod' || '' }}
     env:
-      SEND: ${{ secrets.ASC_KEY_P8 != '' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.mode != 'test' }}
       MODE: ${{ inputs.mode || 'testflight' }}
     steps:
       - uses: actions/checkout@v7
         with: { persist-credentials: false }
       - uses: actions/setup-node@v7
         with: { node-version: 22 }
+      - name: Choose between a test build and TestFlight
+        id: apple
+        env:
+          HAS_KEY: ${{ secrets.ASC_KEY_P8 != '' }}
+        run: |
+          send=no
+          if [ "$HAS_KEY" = true ] && [ "$GITHUB_REF" = refs/heads/main ] && [ "$MODE" != test ]; then send=yes; fi
+          if [ "$HAS_KEY" != true ]; then echo "::notice::No Apple key is saved, so this is only a test build."; fi
+          echo "send=$send" >> "$GITHUB_OUTPUT"
       - name: Test build only
-        if: env.SEND == 'false'
+        if: steps.apple.outputs.send == 'no'
         run: tools/build-ios.sh test
       - name: Build, sign and send to Apple
-        if: env.SEND == 'true'
+        if: steps.apple.outputs.send == 'yes'
         env:
           APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.ASC_KEY_P8 }}
           APP_STORE_CONNECT_KEY_IDENTIFIER: ${{ secrets.ASC_KEY_ID }}
