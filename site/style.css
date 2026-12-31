@@ -23,7 +23,8 @@ section{position:absolute;inset:0}
 .round:disabled{opacity:.35}
 
 #poster{position:absolute;inset:0;width:100%;height:100%}
-.front{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:calc(9vh + var(--st)) 20px calc(5vh + var(--sb));text-align:center}
+.front{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding:calc(9vh + var(--st)) 20px calc(5vh + var(--sb) + var(--ad,0px));text-align:center} /* --ad: room for the banner, set by ads.js */
+.pair{display:flex;gap:8px}
 h1{font-size:clamp(56px,18vw,96px);line-height:.9;max-width:5.2em;color:#fff;text-shadow:0 6px 0 var(--ink)}
 .front p{color:var(--ink);font-weight:800;font-size:18px;margin-top:18px}
 .front .big{margin-top:auto}
@@ -100,5 +101,6 @@ h1{font-size:clamp(56px,18vw,96px);line-height:.9;max-width:5.2em;color:#fff;tex
 #shBtns{display:grid;gap:10px;margin-top:20px}
 #shBtns button{min-height:50px;border-radius:16px;font-weight:800;background:#f3dfe8}
 #shBtns button.go{background:var(--bell);font:400 22px/1 "Bagel Fat One",sans-serif;min-height:60px}
+#shHelp{display:grid;gap:10px}#shHelp:empty{display:none}
 #shBtns .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
