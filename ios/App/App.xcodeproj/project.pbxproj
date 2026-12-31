@@ -7,21 +7,92 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0742D395C795D8205811C121 /* nunito-sans-800.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 82908233B6808420446C612F /* nunito-sans-800.ttf */; };
+		0A76581FC6F744746AAFAF88 /* levels.js in Resources */ = {isa = PBXBuildFile; fileRef = A9B34AE7ABC9519A39E0AB75 /* levels.js */; };
+		0D29C10CA945267338023B78 /* engine.js in Resources */ = {isa = PBXBuildFile; fileRef = 5ABC56544B613528B2B2090A /* engine.js */; };
+		23C28089EFB5E014CE8E3C7D /* nunito-sans-800.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 82908233B6808420446C612F /* nunito-sans-800.ttf */; };
 		2FAD9763203C412B000D30F8 /* config.xml in Resources */ = {isa = PBXBuildFile; fileRef = 2FAD9762203C412B000D30F8 /* config.xml */; };
-		A1AD9763203C412B000D30F8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1AD9762203C412B000D30F8 /* PrivacyInfo.xcprivacy */; };
+		4597BFD675771CA097E967C9 /* nunito-sans-600.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 030D831424A15A13E39094EF /* nunito-sans-600.ttf */; };
+		4A60B2CA5F394AD316F40416 /* scene-1.png in Resources */ = {isa = PBXBuildFile; fileRef = 9DF23BA6EF8B2F76E4F5320D /* scene-1.png */; };
 		4D22ABE92AF431CB00220026 /* CapApp-SPM in Frameworks */ = {isa = PBXBuildFile; productRef = 4D22ABE82AF431CB00220026 /* CapApp-SPM */; };
+		500512A4657906E51613F264 /* Clip.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AD64946F71740C13551BD5D3 /* Clip.xcassets */; };
 		50379B232058CBB4000EE86E /* capacitor.config.json in Resources */ = {isa = PBXBuildFile; fileRef = 50379B222058CBB4000EE86E /* capacitor.config.json */; };
 		504EC3081FED79650016851F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 504EC3071FED79650016851F /* AppDelegate.swift */; };
 		504EC30D1FED79650016851F /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30B1FED79650016851F /* Main.storyboard */; };
 		504EC30F1FED79650016851F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
 		504EC3121FED79650016851F /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 504EC3101FED79650016851F /* LaunchScreen.storyboard */; };
 		50B271D11FEDC1A000F3C39B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 50B271D01FEDC1A000F3C39B /* public */; };
+		5490CF7EE177E20DD038CE63 /* art.js in Resources */ = {isa = PBXBuildFile; fileRef = C75E0A3D7C238D9A373FC2A0 /* art.js */; };
+		5B5349875D53275AC60AFAD4 /* scene-4.png in Resources */ = {isa = PBXBuildFile; fileRef = 26197C4E4975EF4341C78AC3 /* scene-4.png */; };
+		63E48BD6A596204A1CDA919F /* bagel-fat-one-400.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F8B1C2F9813256517E89ED1 /* bagel-fat-one-400.ttf */; };
+		74589CB37B2A863DB0DC35CB /* scene-2.png in Resources */ = {isa = PBXBuildFile; fileRef = 3475C0DD7655038D2C0A8507 /* scene-2.png */; };
+		7D20DDC9E7C09F86B0C1DDED /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB9930FB115922B77E309CA /* Sound.swift */; };
+		7DE66E4E91F1AE2BBB4AF4A7 /* clip.js in Resources */ = {isa = PBXBuildFile; fileRef = 82A60C9271EAB1B3EA86EE94 /* clip.js */; };
+		8151B9873349FF2ABD204763 /* Clip in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 9DEAB5578836AB545CEFFB85 /* Clip */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		815E9F70905E7FC4F9B21D3A /* ClipUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F0DE197BC55022E672E6403 /* ClipUITests.swift */; };
+		8259159699BB92BE97712FD5 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA3EBCD336D042653E12C34 /* Look.swift */; };
+		86A553EF819188AD6403AA1F /* clip.js in Resources */ = {isa = PBXBuildFile; fileRef = 82A60C9271EAB1B3EA86EE94 /* clip.js */; };
+		88D73DB7C3C1FCEE7CA26623 /* Look.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA3EBCD336D042653E12C34 /* Look.swift */; };
+		8E2923E1FB73AFE99DBFBF1F /* art.js in Resources */ = {isa = PBXBuildFile; fileRef = C75E0A3D7C238D9A373FC2A0 /* art.js */; };
+		8EFEFB852C78EE6665408889 /* bagel-fat-one-400.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7F8B1C2F9813256517E89ED1 /* bagel-fat-one-400.ttf */; };
 		9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9582B6822FE993A50072D4E8 /* SceneDelegate.swift */; };
+		9EDD087ADA187A316DB51499 /* levels.js in Resources */ = {isa = PBXBuildFile; fileRef = A9B34AE7ABC9519A39E0AB75 /* levels.js */; };
+		9FB5DC4B1A054166A11D67DD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 504EC30E1FED79650016851F /* Assets.xcassets */; };
+		9FFF4811CB0C3C44CE0188D8 /* Sound.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DB9930FB115922B77E309CA /* Sound.swift */; };
+		A1AD9763203C412B000D30F8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1AD9762203C412B000D30F8 /* PrivacyInfo.xcprivacy */; };
+		AC04E9774C9496C2FF17FB20 /* engine.js in Resources */ = {isa = PBXBuildFile; fileRef = 5ABC56544B613528B2B2090A /* engine.js */; };
+		B1D23381336CD0438A345CAF /* scene-3.png in Resources */ = {isa = PBXBuildFile; fileRef = A754D6C515458BECB53780F6 /* scene-3.png */; };
+		C12D7CE93DCA12FA4E0F99A9 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E1577012C28F4EA89193E5 /* Stage.swift */; };
+		C252DBC53F849DFB0972CAB7 /* ClipApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECFCD427CFC8059B151FA13 /* ClipApp.swift */; };
+		CFA1E82A4FA61FB024D827A3 /* ScenesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB53C7F64F9407BCD94CB799 /* ScenesTests.swift */; };
+		D46D80E418F7628A1D9715B4 /* canvas.js in Resources */ = {isa = PBXBuildFile; fileRef = E9EEA42BA84D3ABEEAE9A753 /* canvas.js */; };
+		D559F5DA9E4F8D64E037AC56 /* canvas.js in Resources */ = {isa = PBXBuildFile; fileRef = E9EEA42BA84D3ABEEAE9A753 /* canvas.js */; };
+		D65DCA153BD3760EDBD916C6 /* scenes.js in Resources */ = {isa = PBXBuildFile; fileRef = 975E3B0D8B9990F147391E34 /* scenes.js */; };
+		DA951F1D0479AABDAB702D09 /* Stage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E1577012C28F4EA89193E5 /* Stage.swift */; };
+		E7355BD0F26D8F0C781DEF8B /* nunito-sans-600.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 030D831424A15A13E39094EF /* nunito-sans-600.ttf */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		2531DA98B7AD3C9983E9592C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 504EC2FC1FED79650016851F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DFD625C79B2C0DDEEED0353;
+			remoteInfo = Clip;
+		};
+		74E6A7A54BCE96B2537D5040 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 504EC2FC1FED79650016851F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7DFD625C79B2C0DDEEED0353;
+			remoteInfo = Clip;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B5268403D69838261158165A /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+				8151B9873349FF2ABD204763 /* Clip in Embed App Clips */,
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		030D831424A15A13E39094EF /* nunito-sans-600.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "nunito-sans-600.ttf"; sourceTree = "<group>"; };
+		0DB9930FB115922B77E309CA /* Sound.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Sound.swift; sourceTree = "<group>"; };
+		143FA4F70982B300EB5A502F /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		19101AE2A6FACE2DB383D07C /* Clip.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Clip.entitlements; sourceTree = "<group>"; };
+		1F0DE197BC55022E672E6403 /* ClipUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipUITests.swift; sourceTree = "<group>"; };
+		26197C4E4975EF4341C78AC3 /* scene-4.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "scene-4.png"; sourceTree = "<group>"; };
 		2FAD9762203C412B000D30F8 /* config.xml */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = config.xml; sourceTree = "<group>"; };
-		A1AD9762203C412B000D30F8 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3475C0DD7655038D2C0A8507 /* scene-2.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "scene-2.png"; sourceTree = "<group>"; };
+		4066CB86AA93A488C770C839 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		50379B222058CBB4000EE86E /* capacitor.config.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = capacitor.config.json; sourceTree = "<group>"; };
 		504EC3041FED79650016851F /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		504EC3071FED79650016851F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -30,16 +101,49 @@
 		504EC3111FED79650016851F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		504EC3131FED79650016851F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
+		5ABC56544B613528B2B2090A /* engine.js */ = {isa = PBXFileReference; includeInIndex = 1; path = engine.js; sourceTree = "<group>"; };
+		6ECFCD427CFC8059B151FA13 /* ClipApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ClipApp.swift; sourceTree = "<group>"; };
+		7F8B1C2F9813256517E89ED1 /* bagel-fat-one-400.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "bagel-fat-one-400.ttf"; sourceTree = "<group>"; };
+		7FA3EBCD336D042653E12C34 /* Look.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Look.swift; sourceTree = "<group>"; };
+		82908233B6808420446C612F /* nunito-sans-800.ttf */ = {isa = PBXFileReference; includeInIndex = 1; path = "nunito-sans-800.ttf"; sourceTree = "<group>"; };
+		82A60C9271EAB1B3EA86EE94 /* clip.js */ = {isa = PBXFileReference; includeInIndex = 1; path = clip.js; sourceTree = "<group>"; };
+		84E1577012C28F4EA89193E5 /* Stage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Stage.swift; sourceTree = "<group>"; };
+		909BD7271B888613340A46B0 /* App.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
 		9582B6822FE993A50072D4E8 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		958DCC722DB07C7200EA8C5F /* debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = debug.xcconfig; path = ../debug.xcconfig; sourceTree = SOURCE_ROOT; };
+		975E3B0D8B9990F147391E34 /* scenes.js */ = {isa = PBXFileReference; includeInIndex = 1; path = scenes.js; sourceTree = "<group>"; };
+		9DEAB5578836AB545CEFFB85 /* Clip */ = {isa = PBXFileReference; includeInIndex = 0; path = Clip; sourceTree = BUILT_PRODUCTS_DIR; };
+		9DF23BA6EF8B2F76E4F5320D /* scene-1.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "scene-1.png"; sourceTree = "<group>"; };
+		A1AD9762203C412B000D30F8 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A754D6C515458BECB53780F6 /* scene-3.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "scene-3.png"; sourceTree = "<group>"; };
+		A898DCF58D7651FBE1816D7B /* ClipUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ClipUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9B34AE7ABC9519A39E0AB75 /* levels.js */ = {isa = PBXFileReference; includeInIndex = 1; path = levels.js; sourceTree = "<group>"; };
+		AB53C7F64F9407BCD94CB799 /* ScenesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScenesTests.swift; sourceTree = "<group>"; };
+		AD64946F71740C13551BD5D3 /* Clip.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Clip.xcassets; sourceTree = "<group>"; };
+		C75E0A3D7C238D9A373FC2A0 /* art.js */ = {isa = PBXFileReference; includeInIndex = 1; path = art.js; sourceTree = "<group>"; };
+		E9EEA42BA84D3ABEEAE9A753 /* canvas.js */ = {isa = PBXFileReference; includeInIndex = 1; path = canvas.js; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		1D3026F995C303B3B0040762 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		504EC3011FED79650016851F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				4D22ABE92AF431CB00220026 /* CapApp-SPM in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C82E183BF0632DE1D0476E34 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -52,6 +156,9 @@
 				958DCC722DB07C7200EA8C5F /* debug.xcconfig */,
 				504EC3061FED79650016851F /* App */,
 				504EC3051FED79650016851F /* Products */,
+				9DCF2EABADE4E2C88AE727D8 /* Frameworks */,
+				9E66FD7338E3074DDA779570 /* Clip */,
+				864BEDF1ACAB7E87B63782A1 /* ClipUITests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -59,6 +166,8 @@
 			isa = PBXGroup;
 			children = (
 				504EC3041FED79650016851F /* App.app */,
+				9DEAB5578836AB545CEFFB85 /* Clip */,
+				A898DCF58D7651FBE1816D7B /* ClipUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -76,8 +185,81 @@
 				2FAD9762203C412B000D30F8 /* config.xml */,
 				A1AD9762203C412B000D30F8 /* PrivacyInfo.xcprivacy */,
 				50B271D01FEDC1A000F3C39B /* public */,
+				909BD7271B888613340A46B0 /* App.entitlements */,
 			);
 			path = App;
+			sourceTree = "<group>";
+		};
+		864BEDF1ACAB7E87B63782A1 /* ClipUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1F0DE197BC55022E672E6403 /* ClipUITests.swift */,
+				AB53C7F64F9407BCD94CB799 /* ScenesTests.swift */,
+				975E3B0D8B9990F147391E34 /* scenes.js */,
+				9DF23BA6EF8B2F76E4F5320D /* scene-1.png */,
+				3475C0DD7655038D2C0A8507 /* scene-2.png */,
+				A754D6C515458BECB53780F6 /* scene-3.png */,
+				26197C4E4975EF4341C78AC3 /* scene-4.png */,
+			);
+			name = ClipUITests;
+			path = ClipUITests;
+			sourceTree = "<group>";
+		};
+		9401867D279BB46F64830D0B /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				5ABC56544B613528B2B2090A /* engine.js */,
+				A9B34AE7ABC9519A39E0AB75 /* levels.js */,
+				C75E0A3D7C238D9A373FC2A0 /* art.js */,
+			);
+			name = Game;
+			path = ../../../site;
+			sourceTree = "<group>";
+		};
+		9DCF2EABADE4E2C88AE727D8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B1D37A999BC4FF173CA3D729 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9E66FD7338E3074DDA779570 /* Clip */ = {
+			isa = PBXGroup;
+			children = (
+				9401867D279BB46F64830D0B /* Game */,
+				C952D54A56F847A414ECA12B /* Fonts */,
+				6ECFCD427CFC8059B151FA13 /* ClipApp.swift */,
+				84E1577012C28F4EA89193E5 /* Stage.swift */,
+				0DB9930FB115922B77E309CA /* Sound.swift */,
+				7FA3EBCD336D042653E12C34 /* Look.swift */,
+				E9EEA42BA84D3ABEEAE9A753 /* canvas.js */,
+				82A60C9271EAB1B3EA86EE94 /* clip.js */,
+				AD64946F71740C13551BD5D3 /* Clip.xcassets */,
+				143FA4F70982B300EB5A502F /* Info.plist */,
+				19101AE2A6FACE2DB383D07C /* Clip.entitlements */,
+			);
+			name = Clip;
+			path = Clip;
+			sourceTree = "<group>";
+		};
+		B1D37A999BC4FF173CA3D729 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				4066CB86AA93A488C770C839 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		C952D54A56F847A414ECA12B /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				7F8B1C2F9813256517E89ED1 /* bagel-fat-one-400.ttf */,
+				030D831424A15A13E39094EF /* nunito-sans-600.ttf */,
+				82908233B6808420446C612F /* nunito-sans-800.ttf */,
+			);
+			name = Fonts;
+			path = Fonts;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -90,10 +272,12 @@
 				504EC3001FED79650016851F /* Sources */,
 				504EC3011FED79650016851F /* Frameworks */,
 				504EC3021FED79650016851F /* Resources */,
+				B5268403D69838261158165A /* Embed App Clips */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				6AD1504DF804AC90A3ACAF5E /* PBXTargetDependency */,
 			);
 			name = App;
 			packageProductDependencies = (
@@ -102,6 +286,41 @@
 			productName = App;
 			productReference = 504EC3041FED79650016851F /* App.app */;
 			productType = "com.apple.product-type.application";
+		};
+		7DFD625C79B2C0DDEEED0353 /* Clip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 06E40A3046246A8D226C14D5 /* Build configuration list for PBXNativeTarget "Clip" */;
+			buildPhases = (
+				927F77F5D1F0F59E728A27FA /* Sources */,
+				C82E183BF0632DE1D0476E34 /* Frameworks */,
+				57AE27A3E95D37D34E7FB7E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Clip;
+			productName = Clip;
+			productReference = 9DEAB5578836AB545CEFFB85 /* Clip */;
+			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		945EA7274F17B0909B90138E /* ClipUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4759EEF9463879F7ED846EA0 /* Build configuration list for PBXNativeTarget "ClipUITests" */;
+			buildPhases = (
+				AE277CA40EA4728BB9E477BF /* Sources */,
+				1D3026F995C303B3B0040762 /* Frameworks */,
+				4A623C1B74B62DB1CC1F2B11 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E24940519813280EF54C400 /* PBXTargetDependency */,
+			);
+			name = ClipUITests;
+			productName = ClipUITests;
+			productReference = A898DCF58D7651FBE1816D7B /* ClipUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -116,6 +335,9 @@
 						CreatedOnToolsVersion = 9.2;
 						LastSwiftMigration = 1100;
 						ProvisioningStyle = Automatic;
+					};
+					945EA7274F17B0909B90138E = {
+						TestTargetID = 7DFD625C79B2C0DDEEED0353;
 					};
 				};
 			};
@@ -136,11 +358,33 @@
 			projectRoot = "";
 			targets = (
 				504EC3031FED79650016851F /* App */,
+				7DFD625C79B2C0DDEEED0353 /* Clip */,
+				945EA7274F17B0909B90138E /* ClipUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		4A623C1B74B62DB1CC1F2B11 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D559F5DA9E4F8D64E037AC56 /* canvas.js in Resources */,
+				86A553EF819188AD6403AA1F /* clip.js in Resources */,
+				AC04E9774C9496C2FF17FB20 /* engine.js in Resources */,
+				9EDD087ADA187A316DB51499 /* levels.js in Resources */,
+				8E2923E1FB73AFE99DBFBF1F /* art.js in Resources */,
+				8EFEFB852C78EE6665408889 /* bagel-fat-one-400.ttf in Resources */,
+				4597BFD675771CA097E967C9 /* nunito-sans-600.ttf in Resources */,
+				23C28089EFB5E014CE8E3C7D /* nunito-sans-800.ttf in Resources */,
+				D65DCA153BD3760EDBD916C6 /* scenes.js in Resources */,
+				4A60B2CA5F394AD316F40416 /* scene-1.png in Resources */,
+				74589CB37B2A863DB0DC35CB /* scene-2.png in Resources */,
+				B1D23381336CD0438A345CAF /* scene-3.png in Resources */,
+				5B5349875D53275AC60AFAD4 /* scene-4.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		504EC3021FED79650016851F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -152,6 +396,23 @@
 				504EC30D1FED79650016851F /* Main.storyboard in Resources */,
 				2FAD9763203C412B000D30F8 /* config.xml in Resources */,
 				A1AD9763203C412B000D30F8 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57AE27A3E95D37D34E7FB7E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D46D80E418F7628A1D9715B4 /* canvas.js in Resources */,
+				7DE66E4E91F1AE2BBB4AF4A7 /* clip.js in Resources */,
+				0D29C10CA945267338023B78 /* engine.js in Resources */,
+				0A76581FC6F744746AAFAF88 /* levels.js in Resources */,
+				5490CF7EE177E20DD038CE63 /* art.js in Resources */,
+				63E48BD6A596204A1CDA919F /* bagel-fat-one-400.ttf in Resources */,
+				E7355BD0F26D8F0C781DEF8B /* nunito-sans-600.ttf in Resources */,
+				0742D395C795D8205811C121 /* nunito-sans-800.ttf in Resources */,
+				500512A4657906E51613F264 /* Clip.xcassets in Resources */,
+				9FB5DC4B1A054166A11D67DD /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -167,7 +428,45 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		927F77F5D1F0F59E728A27FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C252DBC53F849DFB0972CAB7 /* ClipApp.swift in Sources */,
+				DA951F1D0479AABDAB702D09 /* Stage.swift in Sources */,
+				9FFF4811CB0C3C44CE0188D8 /* Sound.swift in Sources */,
+				88D73DB7C3C1FCEE7CA26623 /* Look.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE277CA40EA4728BB9E477BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C12D7CE93DCA12FA4E0F99A9 /* Stage.swift in Sources */,
+				7D20DDC9E7C09F86B0C1DDED /* Sound.swift in Sources */,
+				8259159699BB92BE97712FD5 /* Look.swift in Sources */,
+				815E9F70905E7FC4F9B21D3A /* ClipUITests.swift in Sources */,
+				CFA1E82A4FA61FB024D827A3 /* ScenesTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6AD1504DF804AC90A3ACAF5E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Clip;
+			target = 7DFD625C79B2C0DDEEED0353 /* Clip */;
+			targetProxy = 2531DA98B7AD3C9983E9592C /* PBXContainerItemProxy */;
+		};
+		6E24940519813280EF54C400 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Clip;
+			target = 7DFD625C79B2C0DDEEED0353 /* Clip */;
+			targetProxy = 74E6A7A54BCE96B2537D5040 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		504EC30B1FED79650016851F /* Main.storyboard */ = {
@@ -189,6 +488,44 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
+		00005C581E31CC66EEE41077 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samirovsky.echojump.ClipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Clip;
+			};
+			name = Debug;
+		};
+		4C9403DCD93E0881239871B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Clip/Clip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Clip/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samirovsky.echojump.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
 		504EC3141FED79650016851F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 958DCC722DB07C7200EA8C5F /* debug.xcconfig */;
@@ -303,6 +640,7 @@
 			baseConfigurationReference = 958DCC722DB07C7200EA8C5F /* debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.plist;
@@ -325,6 +663,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/App.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = App/Info.plist;
@@ -342,9 +681,65 @@
 			};
 			name = Release;
 		};
+		67E77B91CA7C72DADDC42ADE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Clip/Clip.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = Clip/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samirovsky.echojump.Clip;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9BD87054859103DEEED4FEBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMPRESS_PNG_FILES = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samirovsky.echojump.ClipUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Clip;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		06E40A3046246A8D226C14D5 /* Build configuration list for PBXNativeTarget "Clip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4C9403DCD93E0881239871B1 /* Release */,
+				67E77B91CA7C72DADDC42ADE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4759EEF9463879F7ED846EA0 /* Build configuration list for PBXNativeTarget "ClipUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BD87054859103DEEED4FEBE /* Release */,
+				00005C581E31CC66EEE41077 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		504EC2FF1FED79650016851F /* Build configuration list for PBXProject "App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
