@@ -33,8 +33,7 @@ jobs:
       - run: npm run test:app
   build:
     needs: play
-    # The Intel Macs have the same Xcode, and are free when the Apple silicon ones (macos-26) are full.
-    runs-on: macos-26-intel
+    runs-on: xcode-27 # has the iOS 27 SDK, which Apple requires from April 2027
     timeout-minutes: 40
     # The Apple secrets can be saved in the "prod" environment or for the whole repository.
     environment: ${{ github.ref == 'refs/heads/main' && 'prod' || '' }}
