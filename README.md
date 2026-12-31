@@ -24,3 +24,11 @@ Never commit the key file. `.gitignore` blocks `*.p8`, but check before you push
 - `tools/make-icon.js`: draws the launch screen. The icon is a finished picture in `ios/App/App/Assets.xcassets/AppIcon.appiconset`.
 
 Fonts are Bagel Fat One and Nunito Sans; their licences are in `site/fonts`.
+
+## Ads and purchases (iPhone app only)
+- `ads.json`: the AdMob ids. Test and TestFlight builds always use Google's test ids. Only a `public` build uses the real ones, and it stops if they are missing.
+- `site/ads.js`: a banner on the start screen, a full-screen ad after every third finished round at most (and 2 minutes apart), optional videos, the consent message and the "Privacy and ads" window.
+- `site/shop.js` and `site/shop-items.js`: Apple in-app purchases. Every item id is a product in App Store Connect, such as `com.samirovsky.echojump.plus`.
+- `tools/mock-ads.js`: stands in for AdMob and Apple in the tests.
+
+A `public` build also shows up in TestFlight. Don't tap its ads: Google closes accounts for that. Never ask or reward players for tapping an ad; rewarding a watched video is allowed. `@capacitor-community/admob` is held at 8.3.0 because later versions add a library that uses a private Apple API by default, which Apple can reject.
