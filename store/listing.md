@@ -23,25 +23,23 @@ A pit too wide to jump? Leap, freeze an echo in mid-air, then use yourself as th
 - One new idea at a time, with a hint that shows you the next run
 - Play upright or sideways
 
-Free to play, with ads and optional purchases. Your progress stays on your iPhone.
+Free to play, with ads. Optional purchases: Echo Jump Plus removes the banner and full-screen ads and gives unlimited hints. You can also buy hints in packs. Every level can be played without paying. Your progress stays on your iPhone.
 
 ## Notes for App Review
 No account is needed. Progress is stored on the device.
 
 How to see the main idea: open level 2, "Hold the door". Walk onto the plate and press Echo. The run restarts, and your last run replays beside you and holds the door open while you walk through to the bell.
 
-Stuck on a level? Pause and press "Show me the first run". A white bell then plays a worked solution.
+Stuck on a level? Pause and press "Show me the first run". A white bell then plays a worked solution. This uses one hint, and new players start with 3.
 
 Level 2 is open from the start. Later levels open as you finish earlier ones.
 
-Ads: a banner on the start screen only, and a full-screen ad between rounds, never during play. An optional video opens the next locked level. "Privacy and ads" in the game has the privacy policy, the ad choices and a way to report an ad.
+Ads: a banner on the start screen only, and a full-screen ad between rounds, never during play. An optional video gives one hint. "Privacy and ads" in the game has the privacy policy, the ad choices and a way to report an ad.
 
-Purchases: TO FILL IN
+Purchases: press Shop on the start screen. Echo Jump Plus is a one-time purchase: no banner or full-screen ads and unlimited hints. Packs of 5 or 20 hints each open the worked solution of one level for good. Nothing bought is random. New players start with 3 hints. "Restore purchases" is at the bottom of the shop.
 
 ## Before this is sent
-- Replace "TO FILL IN" above with what the purchases are and where to find them. Until then the workflow leaves the review notes out.
-- List the purchases in `app-store.json`, with a picture of the shop in `store/shop.png`. Pulse Chain's file shows how.
-- Check that the ads and purchases above match the finished build, and say in the description what has to be paid for (rule 2.3.2).
+- Check that the ads and purchases above match the finished build.
 - If anything bought has a random result, change `lootBox` in the age rating to true.
 
 ## Age rating

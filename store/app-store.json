@@ -2,7 +2,7 @@
   "privacyUrl": "https://thetundev90.github.io/echo-jump/privacy/",
   "supportUrl": "https://thetundev90.github.io/support/",
   "marketingUrl": "https://thetundev90.github.io/echo-jump/",
-  "copyright": "",
+  "copyright": "2026 Samir Tabib",
   "subcategories": [
     "GAMES_PUZZLE",
     "GAMES_ACTION"
@@ -35,7 +35,32 @@
     "alcoholTobaccoOrDrugUseOrReferences": "NONE",
     "medicalOrTreatmentInformation": "NONE",
     "gamblingSimulated": "NONE",
-    "contests": "NONE"
+    "contests": "NONE",
+    "datingAndRelationships": false,
+    "sharedLocation": false
   },
-  "purchases": []
+  "purchases": [
+    {
+      "id": "plus",
+      "type": "NON_CONSUMABLE",
+      "price": "3.99",
+      "name": "Echo Jump Plus",
+      "text": "No banner or full-screen ads, unlimited hints"
+    },
+    {
+      "id": "five",
+      "type": "CONSUMABLE",
+      "price": "0.99",
+      "name": "5 hints",
+      "text": "See how a level is solved"
+    },
+    {
+      "id": "twenty",
+      "type": "CONSUMABLE",
+      "price": "2.99",
+      "name": "20 hints",
+      "text": "See how a level is solved"
+    }
+  ],
+  "purchaseNote": "Press Shop on the start screen. \"Restore purchases\" is at the bottom of the shop."
 }
